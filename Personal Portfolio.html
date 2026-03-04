@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            width: 100%;
+            background: #222;
+            padding: 15px 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00adb5;
+        }
+
+        section {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        /* Home Section */
+        #home {
+            background: linear-gradient(to right, #00adb5, #393e46);
+            color: white;
+            padding-top: 150px;
+        }
+
+        #home img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin-top: 20px;
+            border: 5px solid white;
+        }
+
+        #home h1 {
+            font-size: 40px;
+        }
+
+        #home p {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        /* About Section */
+        #about {
+            background: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 30px;
+            color: #00adb5;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .skill-box {
+            background: #00adb5;
+            color: white;
+            padding: 15px 25px;
+            margin: 10px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: scale(1.1);
+            background: #393e46;
+        }
+
+        /* Projects */
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            background: white;
+            width: 280px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Contact */
+        #contact {
+            background: #222;
+            color: white;
+        }
+
+        footer {
+            padding: 15px;
+            background: black;
+            color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            background: #00adb5;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #393e46;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Hello, I'm Kumutha A</h1>
+        <p>Web Developer | Front-End Designer | Problem Solver</p>
+        
+        <p>I create modern, responsive, and user-friendly websites.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I am a passionate web developer with strong skills in HTML, CSS, and JavaScript.
+                I enjoy building interactive and visually appealing websites.
+            </p>
+            <br>
+            <h3>Education</h3>
+            <p>Bachelor's Degree in Computer Science</p>
+            <br>
+            <h3>Professional Experience</h3>
+            <p>Worked on multiple academic and personal web development projects.</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">Responsive Design</div>
+            <div class="skill-box">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Stopwatch Web App</h3>
+                <p>A fully functional stopwatch using JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Tic-Tac-Toe Game</h3>
+                <p>An interactive game built using HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Responsive Landing Page</h3>
+                <p>A modern responsive website layout.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: kumutha@email.com</p>
+        <p>Phone: +91 9876543210</p>
+        <br>
+        <button onclick="showMessage()">Send Message</button>
+    </section>
+
+    <footer>
+        <p>© 2026 Kumutha | All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("Thank you for visiting my portfolio!");
+        }
+
+        // Change nav background on scroll
+        window.addEventListener("scroll", function() {
+            let nav = document.querySelector("nav");
+            if (window.scrollY > 50) {
+                nav.style.background = "#00adb5";
+            } else {
+                nav.style.background = "#222";
+            }
+        });
+    </script>
+
+</body>
+</html>
